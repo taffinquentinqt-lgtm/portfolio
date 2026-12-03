@@ -2981,10 +2981,18 @@ section { scroll-margin-top:84px; }
 
         const representedTotal = clientTotals.actian + clientTotals.controlup
           + clientTotals.fgdesign + clientTotals.scalefast;
-        const totalElement = document.getElementById("portfolio-total-rdv");
-        if (totalElement) totalElement.textContent = totalRdv.toLocaleString("fr-FR");
-        const heroTotalElement = document.getElementById("portfolio-hero-rdv");
-        if (heroTotalElement) heroTotalElement.textContent = totalRdv.toLocaleString("fr-FR");
+        const formattedTotal = totalRdv.toLocaleString("fr-FR");
+        ["portfolio-total-rdv", "portfolio-hero-rdv"].forEach(id => {
+          const element = document.getElementById(id);
+          if (element) element.textContent = formattedTotal;
+        });
+        const descriptionMeta = document.querySelector('meta[name="description"]');
+        if (descriptionMeta) {
+          descriptionMeta.content = descriptionMeta.content.replace(
+            /\\b\\d+\\s+rendez-vous\\b/i,
+            formattedTotal + " rendez-vous"
+          );
+        }
 
         if (representedTotal !== totalRdv) return;
 
