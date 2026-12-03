@@ -1,8 +1,3 @@
-Traceback (most recent call last):
-  File "C:\Users\Quentin\Documents\Codex\2026-12-03\cor\work\results_everywhere.py", line 32, in <module>
-    if s.count(old_nav)!=1: raise RuntimeError("nav block mismatch")
-                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: nav block mismatch
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -11,7 +6,7 @@ RuntimeError: nav block mismatch
 
   <title>Quentin Taffin | SDR B2B, prospection &amp; génération de pipeline</title>
 
-  <meta name="description" content="Quentin Taffin, SDR B2B : prospection multicanale, ciblage ICP et génération de rendez-vous. 77 rendez-vous sur quatre campagnes, résultats arrêtés au 3 décembre 2026.">
+  <meta name="description" content="Quentin Taffin, SDR B2B : prospection multicanale, ciblage ICP et génération de rendez-vous. 78 rendez-vous sur quatre campagnes, résultats arrêtés au 3 décembre 2026.">
 
   <meta name="author" content="Quentin Taffin">
   <meta name="theme-color" content="#02050a">
@@ -2987,7 +2982,7 @@ section { scroll-margin-top:84px; }
         const representedTotal = clientTotals.actian + clientTotals.controlup
           + clientTotals.fgdesign + clientTotals.scalefast;
         const formattedTotal = totalRdv.toLocaleString("fr-FR");
-        ["portfolio-total-rdv", "portfolio-hero-rdv"].forEach(id => {
+        ["portfolio-total-rdv", "portfolio-hero-rdv", "portfolio-section-rdv"].forEach(id => {
           const element = document.getElementById(id);
           if (element) element.textContent = formattedTotal;
         });
