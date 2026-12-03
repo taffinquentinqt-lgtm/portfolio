@@ -2989,7 +2989,7 @@ section { scroll-margin-top:84px; }
         const descriptionMeta = document.querySelector('meta[name="description"]');
         if (descriptionMeta) {
           descriptionMeta.content = descriptionMeta.content.replace(
-            /\\b\\d+\\s+rendez-vous\\b/i,
+            /\b\d+\s+rendez-vous\b/i,
             formattedTotal + " rendez-vous"
           );
         }
