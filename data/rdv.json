@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:18:17.199Z",
+  "updatedAt": "2026-12-03T17:18:22.255Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
@@ -116,7 +116,7 @@
     {
       "date": "2026-12-03",
       "client": "ScaleFast",
-      "rdv": 2,
+      "rdv": 1,
       "leads": 0
     }
   ],
@@ -134,7 +134,7 @@
       "leads": 0
     },
     "ScaleFast": {
-      "rdv": 12,
+      "rdv": 11,
       "leads": 0
     }
   }
