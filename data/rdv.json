@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T16:38:01.133Z",
+  "updatedAt": "2026-12-03T17:07:22.990Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
-    "rdv": 77,
+    "rdv": 78,
     "leads": 0,
-    "tauxConversionSurAppelsDecroches": 9.01
+    "tauxConversionSurAppelsDecroches": 9.12
   },
   "dailyActivity": [
     {
@@ -54,7 +54,7 @@
       "date": "2026-12-03",
       "appelsEmis": 0,
       "appelsDecroches": 0,
-      "rdv": 4,
+      "rdv": 5,
       "leads": 0
     }
   ],
@@ -116,7 +116,7 @@
     {
       "date": "2026-12-03",
       "client": "ScaleFast",
-      "rdv": 1,
+      "rdv": 2,
       "leads": 0
     }
   ],
@@ -134,7 +134,7 @@
       "leads": 0
     },
     "ScaleFast": {
-      "rdv": 11,
+      "rdv": 12,
       "leads": 0
     }
   }
