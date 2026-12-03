@@ -2575,6 +2575,18 @@ section { scroll-margin-top:84px; }
   .reveal { opacity:1 !important; transform:none !important; }
 }
 
+
+.hero-results{display:flex;align-items:center;gap:22px;max-width:540px;margin:26px 0 24px;padding:17px 20px;background:linear-gradient(110deg,rgba(57,189,248,.14),rgba(7,19,33,.88));border:1px solid rgba(57,189,248,.35);box-shadow:0 12px 40px rgba(0,0,0,.2)}
+.hero-result-main{display:flex;align-items:baseline;gap:10px;flex:0 0 auto}
+.hero-result-main strong{color:var(--cyan);font-size:clamp(54px,6vw,72px);line-height:.9;letter-spacing:-.07em}
+.hero-result-main span{color:var(--white);font-size:12px;line-height:1.3;font-weight:700}
+.hero-result-detail{display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--border);padding-left:20px}
+.hero-result-detail>span{font:9px var(--mono);letter-spacing:.1em;color:var(--cyan)}
+.hero-result-detail strong{font-size:11px;line-height:1.55;color:var(--text)}
+.hero-result-detail a{font:9px var(--mono);letter-spacing:.04em;color:var(--muted)}
+.hero-result-detail a:hover{color:var(--cyan)}
+@media(max-width:600px){.hero-results{gap:14px;padding:14px}.hero-result-main{gap:7px}.hero-result-main strong{font-size:56px}.hero-result-detail{padding-left:13px}.hero-result-detail strong{font-size:10px}}
+
 </style>
 </head>
 
@@ -2647,7 +2659,11 @@ section { scroll-margin-top:84px; }
       <div class="eyebrow">SDR B2B <span aria-hidden="true">//</span> PROSPECTION <span aria-hidden="true">//</span> GÉNÉRATION DE PIPELINE</div>
       <h1 id="hero-title">Quentin<br><span>Taffin.</span></h1>
       <p class="hero-description">J’accompagne les équipes B2B dans l’ouverture de nouvelles conversations commerciales : <strong>ciblage ICP, préparation des données et prospection par téléphone, LinkedIn et email.</strong></p>
-      <p class="hero-supporting">Data &amp; IT, Digital Workplace, événementiel et direction commerciale : une approche adaptée à chaque marché.</p>
+      <div class="hero-results reveal" aria-label="Résultats clés">
+        <div class="hero-result-main"><strong id="portfolio-hero-rdv">77</strong><span>rendez-vous<br>générés</span></div>
+        <div class="hero-result-detail"><span>QUATRE CAMPAGNES</span><strong>Data &amp; IT · Digital Workplace<br>Événementiel · Direction commerciale</strong><a href="#campaigns">Voir les résultats détaillés ↓</a></div>
+      </div>
+      <p class="hero-supporting">Des approches adaptées à chaque marché et aux interlocuteurs ciblés.</p>
       <div class="hero-actions">
         <a href="#campaigns" class="btn btn-primary">Voir les résultats ↓</a>
         <a href="mailto:taffinquentin.qt@gmail.com?subject=%C3%89change%20professionnel%20-%20Quentin%20Taffin" class="btn btn-secondary">Me contacter ↗</a>
@@ -2967,6 +2983,8 @@ section { scroll-margin-top:84px; }
           + clientTotals.fgdesign + clientTotals.scalefast;
         const totalElement = document.getElementById("portfolio-total-rdv");
         if (totalElement) totalElement.textContent = totalRdv.toLocaleString("fr-FR");
+        const heroTotalElement = document.getElementById("portfolio-hero-rdv");
+        if (heroTotalElement) heroTotalElement.textContent = totalRdv.toLocaleString("fr-FR");
 
         if (representedTotal !== totalRdv) return;
 
