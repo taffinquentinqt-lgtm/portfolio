@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:36:44.100Z",
+  "updatedAt": "2026-12-03T16:38:01.133Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
@@ -110,7 +110,7 @@
     {
       "date": "2026-12-03",
       "client": "FG Design",
-      "rdv": 2,
+      "rdv": 4,
       "leads": 0
     },
     {
@@ -130,7 +130,7 @@
       "leads": 0
     },
     "FG Design": {
-      "rdv": 42,
+      "rdv": 44,
       "leads": 0
     },
     "ScaleFast": {
