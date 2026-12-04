@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T14:46:05.801Z",
+  "updatedAt": "2026-12-04T14:46:08.533Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
-    "rdv": 77,
+    "rdv": 79,
     "leads": 0,
-    "tauxConversionSurAppelsDecroches": 9.01
+    "tauxConversionSurAppelsDecroches": 9.24
   },
   "dailyActivity": [
     {
@@ -61,7 +61,7 @@
       "date": "2026-12-04",
       "appelsEmis": 0,
       "appelsDecroches": 0,
-      "rdv": 0,
+      "rdv": 2,
       "leads": 0
     }
   ],
