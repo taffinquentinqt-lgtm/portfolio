@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T14:47:06.312Z",
+  "updatedAt": "2026-12-10T17:56:16.566Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
-    "rdv": 79,
+    "rdv": 81,
     "leads": 0,
-    "tauxConversionSurAppelsDecroches": 9.24
+    "tauxConversionSurAppelsDecroches": 9.47
   },
   "dailyActivity": [
     {
@@ -66,6 +66,13 @@
     },
     {
       "date": "2026-12-04",
+      "appelsEmis": 0,
+      "appelsDecroches": 0,
+      "rdv": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-12-10",
       "appelsEmis": 0,
       "appelsDecroches": 0,
       "rdv": 2,
@@ -132,6 +139,30 @@
       "client": "ScaleFast",
       "rdv": 1,
       "leads": 0
+    },
+    {
+      "date": "2026-12-04",
+      "client": "ScaleFast",
+      "rdv": 1,
+      "leads": 0
+    },
+    {
+      "date": "2026-12-04",
+      "client": "FG Design",
+      "rdv": 1,
+      "leads": 0
+    },
+    {
+      "date": "2026-12-10",
+      "client": "FG Design",
+      "rdv": 1,
+      "leads": 0
+    },
+    {
+      "date": "2026-12-10",
+      "client": "ScaleFast",
+      "rdv": 1,
+      "leads": 0
     }
   ],
   "byClient": {
@@ -144,11 +175,11 @@
       "leads": 0
     },
     "FG Design": {
-      "rdv": 44,
+      "rdv": 46,
       "leads": 0
     },
     "ScaleFast": {
-      "rdv": 11,
+      "rdv": 13,
       "leads": 0
     }
   }
