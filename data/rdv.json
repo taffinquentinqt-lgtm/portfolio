@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:33:29.766Z",
+  "updatedAt": "2026-12-30T13:33:53.970Z",
   "totals": {
     "appelsEmis": 0,
     "appelsDecroches": 855,
@@ -76,6 +76,13 @@
       "appelsEmis": 0,
       "appelsDecroches": 0,
       "rdv": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-12-23",
+      "appelsEmis": 0,
+      "appelsDecroches": 0,
+      "rdv": 0,
       "leads": 0
     }
   ],
